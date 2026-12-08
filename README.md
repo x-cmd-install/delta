@@ -14,23 +14,23 @@ x install delta
 
 ## Code insight
 
-Total: **79,250** lines of code across **136** files in the top 5 languages.
+Total: **80,620** lines of code across **135** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 41,633 | 0 | 0 | 5 |
-| Rust | 34,452 | 1,691 | 2,934 | 103 |
+| Rust | 35,822 | 1,713 | 3,072 | 102 |
 | Html | 965 | 18 | 136 | 3 |
 | JavaScript | 835 | 69 | 124 | 5 |
 | Bash | 642 | 51 | 82 | 20 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.3 / 10**
+Overall score: **4.5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
+- **Code-Review** (2/10) — Found 8/30 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.23.0` (2026-11-28)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 33,102 · **Forks**: 781 · **Open issues**: 968 · **Contributors**: 164
+- **Stars**: 33,157 · **Forks**: 741 · **Open issues**: 969 · **Contributors**: 168
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 659 · **Open PRs**: 191 · **Closed issues**: 659 · **Open issues**: 309 · **Commits**: 2278
+- **Releases**: 68 · **Merged PRs**: 666 · **Open PRs**: 189 · **Closed issues**: 664 · **Open issues**: 305 · **Commits**: 2299
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 32 | 24 | 11 | 5 | 81 |
-| last60d | 2026-10-07 | 4 | 33 | 52 | 11 | 12 | 81 |
-| 90d | 2026-09-07 | 6 | 38 | 73 | 14 | 21 | 97 |
-| last180d | 2026-06-09 | 6 | 42 | 102 | 17 | 35 | 100 |
-| 360d | 2025-12-11 | 9 | 48 | 129 | 36 | 50 | 115 |
-| last720d | 2024-12-16 | 9 | 69 | 152 | 59 | 92 | 140 |
+| 30d | 2026-11-08 | 4 | 37 | 21 | 10 | 6 | 92 |
+| last60d | 2026-10-09 | 4 | 40 | 49 | 12 | 12 | 102 |
+| 90d | 2026-09-09 | 6 | 45 | 70 | 15 | 20 | 118 |
+| last180d | 2026-06-11 | 6 | 49 | 100 | 18 | 35 | 121 |
+| 360d | 2025-12-13 | 9 | 54 | 126 | 37 | 50 | 135 |
+| last720d | 2024-12-18 | 9 | 76 | 150 | 60 | 91 | 161 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for delta lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:31Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:41:41Z._
