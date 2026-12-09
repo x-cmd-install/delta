@@ -14,12 +14,12 @@ x install delta
 
 ## Code insight
 
-Total: **80,620** lines of code across **135** files in the top 5 languages.
+Total: **81,271** lines of code across **135** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 41,633 | 0 | 0 | 5 |
-| Rust | 35,822 | 1,713 | 3,072 | 102 |
+| Rust | 36,473 | 1,715 | 3,134 | 102 |
 | Html | 965 | 18 | 136 | 3 |
 | JavaScript | 835 | 69 | 124 | 5 |
 | Bash | 642 | 51 | 82 | 20 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.23.0` (2026-11-28)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 33,157 · **Forks**: 741 · **Open issues**: 969 · **Contributors**: 168
+- **Stars**: 33,166 · **Forks**: 739 · **Open issues**: 969 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 666 · **Open PRs**: 189 · **Closed issues**: 664 · **Open issues**: 305 · **Commits**: 2299
+- **Releases**: 68 · **Merged PRs**: 668 · **Open PRs**: 190 · **Closed issues**: 664 · **Open issues**: 305 · **Commits**: 2301
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 37 | 21 | 10 | 6 | 92 |
-| last60d | 2026-10-09 | 4 | 40 | 49 | 12 | 12 | 102 |
-| 90d | 2026-09-09 | 6 | 45 | 70 | 15 | 20 | 118 |
-| last180d | 2026-06-11 | 6 | 49 | 100 | 18 | 35 | 121 |
-| 360d | 2025-12-13 | 9 | 54 | 126 | 37 | 50 | 135 |
-| last720d | 2024-12-18 | 9 | 76 | 150 | 60 | 91 | 161 |
+| 30d | 2026-11-09 | 4 | 38 | 22 | 10 | 6 | 94 |
+| last60d | 2026-10-10 | 4 | 42 | 49 | 12 | 12 | 104 |
+| 90d | 2026-09-10 | 6 | 47 | 70 | 15 | 20 | 120 |
+| last180d | 2026-06-12 | 6 | 51 | 101 | 18 | 35 | 123 |
+| 360d | 2025-12-14 | 9 | 56 | 127 | 36 | 50 | 137 |
+| last720d | 2024-12-19 | 9 | 78 | 151 | 60 | 91 | 163 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for delta lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:41:41Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:14:51Z._
