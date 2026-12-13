@@ -14,12 +14,12 @@ x install delta
 
 ## Code insight
 
-Total: **81,557** lines of code across **135** files in the top 5 languages.
+Total: **81,815** lines of code across **135** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 41,633 | 0 | 0 | 5 |
-| Rust | 36,759 | 1,715 | 3,151 | 102 |
+| Rust | 37,015 | 1,716 | 3,169 | 102 |
 | Html | 965 | 18 | 136 | 3 |
 | JavaScript | 835 | 69 | 124 | 5 |
 | Bash | 642 | 51 | 82 | 20 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,094 · **Forks**: 739 · **Open issues**: 971 · **Contributors**: 169
+- **Stars**: 33,105 · **Forks**: 740 · **Open issues**: 971 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 668 · **Open PRs**: 194 · **Closed issues**: 664 · **Open issues**: 307 · **Commits**: 2308
+- **Releases**: 68 · **Merged PRs**: 668 · **Open PRs**: 196 · **Closed issues**: 664 · **Open issues**: 307 · **Commits**: 2309
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 31 | 26 | 10 | 8 | 101 |
-| last60d | 2026-10-13 | 4 | 42 | 52 | 12 | 13 | 111 |
-| 90d | 2026-09-13 | 6 | 47 | 72 | 15 | 21 | 127 |
-| last180d | 2026-06-15 | 6 | 51 | 106 | 18 | 37 | 130 |
-| 360d | 2025-12-17 | 9 | 56 | 131 | 36 | 52 | 144 |
-| last720d | 2024-12-22 | 9 | 77 | 155 | 60 | 93 | 170 |
+| 30d | 2026-11-13 | 4 | 30 | 28 | 10 | 8 | 81 |
+| last60d | 2026-10-14 | 4 | 42 | 54 | 12 | 13 | 112 |
+| 90d | 2026-09-14 | 6 | 47 | 74 | 15 | 21 | 127 |
+| last180d | 2026-06-16 | 6 | 51 | 108 | 18 | 37 | 131 |
+| 360d | 2025-12-18 | 9 | 56 | 133 | 36 | 52 | 145 |
+| last720d | 2024-12-23 | 9 | 77 | 157 | 60 | 93 | 171 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for delta lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:50:20Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:14:11Z._
