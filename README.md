@@ -14,15 +14,15 @@ x install delta
 
 ## Code insight
 
-Total: **82,025** lines of code across **135** files in the top 5 languages.
+Total: **82,569** lines of code across **135** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 41,633 | 0 | 0 | 5 |
-| Rust | 37,225 | 1,729 | 3,184 | 102 |
+| Rust | 37,812 | 1,758 | 3,219 | 103 |
 | Html | 965 | 18 | 136 | 3 |
 | JavaScript | 835 | 69 | 124 | 5 |
-| Bash | 642 | 51 | 82 | 20 |
+| Bash | 629 | 46 | 82 | 19 |
 
 ## OpenSSF Scorecard
 
@@ -42,45 +42,45 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `0.24.0` (2026-12-17)
-- **Last commit**: 2026-12-16
+- **Latest**: `0.25.0` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 33,083 · **Forks**: 745 · **Open issues**: 980 · **Contributors**: 171
+- **Stars**: 33,092 · **Forks**: 746 · **Open issues**: 984 · **Contributors**: 174
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 670 · **Open PRs**: 201 · **Closed issues**: 669 · **Open issues**: 311 · **Commits**: 2325
+- **Releases**: 70 · **Merged PRs**: 676 · **Open PRs**: 199 · **Closed issues**: 676 · **Open issues**: 308 · **Commits**: 2334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 5 | 27 | 29 | 13 | 10 | 97 |
-| last60d | 2026-10-19 | 5 | 44 | 43 | 17 | 13 | 128 |
-| 90d | 2026-09-19 | 7 | 48 | 76 | 19 | 25 | 143 |
-| last180d | 2026-06-21 | 7 | 53 | 113 | 23 | 39 | 147 |
-| 360d | 2025-12-23 | 10 | 58 | 138 | 40 | 56 | 161 |
-| last720d | 2024-12-28 | 10 | 79 | 162 | 65 | 96 | 187 |
+| 30d | 2026-11-19 | 6 | 32 | 28 | 16 | 9 | 106 |
+| last60d | 2026-10-20 | 6 | 50 | 42 | 22 | 12 | 137 |
+| 90d | 2026-09-20 | 8 | 54 | 74 | 24 | 24 | 152 |
+| last180d | 2026-06-22 | 8 | 59 | 111 | 28 | 37 | 156 |
+| 360d | 2025-12-24 | 11 | 64 | 137 | 45 | 55 | 170 |
+| last720d | 2024-12-29 | 11 | 85 | 160 | 70 | 95 | 196 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [delta-0.24.0-aarch64-apple-darwin.tar.gz](https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-aarch64-apple-darwin.tar.gz) | 7.1 MiB | `native/darwin/arm64` |
-| [delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/linux/arm64/glibc` |
-| [delta-0.24.0-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-arm-unknown-linux-gnueabihf.tar.gz) | 7.5 MiB | `native/linux/arm/glibc` |
-| [delta-0.24.0-i686-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-i686-unknown-linux-gnu.tar.gz) | 8.9 MiB | `native/linux/x86/glibc` |
-| [delta-0.24.0-x86_64-pc-windows-msvc.zip](https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-pc-windows-msvc.zip) | 7.6 MiB | `native/win/x64` |
-| [delta-0.24.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-unknown-linux-gnu.tar.gz) | 8.2 MiB | `native/linux/x64/glibc` |
-| [delta-0.24.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-unknown-linux-musl.tar.gz) | 8.2 MiB | `native/linux/x64/musl` |
-| [git-delta-musl_0.24.0_amd64.deb](https://github.com/dandavison/delta/releases/download/0.24.0/git-delta-musl_0.24.0_amd64.deb) | 6.2 MiB | `runtime/deb/amd64` |
-| [git-delta_0.24.0_amd64.deb](https://github.com/dandavison/delta/releases/download/0.24.0/git-delta_0.24.0_amd64.deb) | 6.1 MiB | `runtime/deb/amd64` |
-| [git-delta_0.24.0_arm64.deb](https://github.com/dandavison/delta/releases/download/0.24.0/git-delta_0.24.0_arm64.deb) | 5.3 MiB | `runtime/deb/arm64` |
-| [git-delta_0.24.0_armhf.deb](https://github.com/dandavison/delta/releases/download/0.24.0/git-delta_0.24.0_armhf.deb) | 5.3 MiB | `runtime/deb/armhf` |
-| [git-delta_0.24.0_i386.deb](https://github.com/dandavison/delta/releases/download/0.24.0/git-delta_0.24.0_i386.deb) | 6.7 MiB | `runtime/deb/i386` |
+| [delta-0.25.0-aarch64-apple-darwin.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz) | 7.1 MiB | `native/darwin/arm64` |
+| [delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/linux/arm64/glibc` |
+| [delta-0.25.0-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-arm-unknown-linux-gnueabihf.tar.gz) | 7.5 MiB | `native/linux/arm/glibc` |
+| [delta-0.25.0-i686-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-i686-unknown-linux-gnu.tar.gz) | 8.9 MiB | `native/linux/x86/glibc` |
+| [delta-0.25.0-x86_64-pc-windows-msvc.zip](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip) | 7.6 MiB | `native/win/x64` |
+| [delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz) | 8.2 MiB | `native/linux/x64/glibc` |
+| [delta-0.25.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-musl.tar.gz) | 8.2 MiB | `native/linux/x64/musl` |
+| [git-delta-musl_0.25.0_amd64.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta-musl_0.25.0_amd64.deb) | 6.2 MiB | `runtime/deb/amd64` |
+| [git-delta_0.25.0_amd64.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_amd64.deb) | 6.1 MiB | `runtime/deb/amd64` |
+| [git-delta_0.25.0_arm64.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_arm64.deb) | 5.3 MiB | `runtime/deb/arm64` |
+| [git-delta_0.25.0_armhf.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_armhf.deb) | 5.3 MiB | `runtime/deb/armhf` |
+| [git-delta_0.25.0_i386.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_i386.deb) | 6.7 MiB | `runtime/deb/i386` |
 
 ## Improve this data
 
@@ -91,4 +91,4 @@ Install metadata for delta lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:24Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:59:43Z._
