@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,150 · **Forks**: 705 · **Open issues**: 986 · **Contributors**: 182
+- **Stars**: 33,156 · **Forks**: 707 · **Open issues**: 987 · **Contributors**: 182
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 694 · **Open PRs**: 188 · **Closed issues**: 735 · **Open issues**: 251 · **Commits**: 2358
+- **Releases**: 70 · **Merged PRs**: 694 · **Open PRs**: 192 · **Closed issues**: 735 · **Open issues**: 252 · **Commits**: 2358
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 43 | 34 | 17 | 8 | 111 |
-| last60d | 2026-10-25 | 6 | 65 | 48 | 25 | 11 | 161 |
-| 90d | 2026-09-25 | 8 | 67 | 77 | 27 | 21 | 176 |
-| last180d | 2026-06-27 | 8 | 76 | 108 | 35 | 32 | 180 |
-| 360d | 2025-12-29 | 11 | 82 | 129 | 57 | 45 | 194 |
-| last720d | 2025-01-03 | 11 | 103 | 151 | 93 | 74 | 220 |
+| 30d | 2026-11-25 | 3 | 42 | 38 | 17 | 9 | 111 |
+| last60d | 2026-10-26 | 6 | 64 | 52 | 25 | 12 | 161 |
+| 90d | 2026-09-26 | 8 | 67 | 80 | 27 | 22 | 176 |
+| last180d | 2026-06-28 | 8 | 76 | 112 | 35 | 33 | 180 |
+| 360d | 2025-12-30 | 11 | 82 | 133 | 57 | 46 | 194 |
+| last720d | 2025-01-04 | 11 | 103 | 155 | 93 | 75 | 220 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for delta lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:56:57Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:51:08Z._
