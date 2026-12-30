@@ -14,12 +14,12 @@ x install delta
 
 ## 代码洞察
 
-合计: **84,137** 行代码（覆盖前 5 种语言、共 **137** 个文件）。
+合计: **85,123** 行代码（覆盖前 5 种语言、共 **140** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 41,633 | 0 | 0 | 5 |
-| Rust | 39,380 | 1,797 | 3,317 | 105 |
+| Rust | 40,368 | 1,815 | 3,393 | 108 |
 | Html | 965 | 18 | 136 | 3 |
 | JavaScript | 835 | 69 | 124 | 5 |
 | Bash | 629 | 46 | 82 | 19 |
@@ -42,45 +42,45 @@ x install delta
 
 ## 发布
 
-- **最新版本**: `0.25.0` (2026-12-18)
-- **最近提交**: 2026-12-28
+- **最新版本**: `0.26.2` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 33,190 · **Fork**: 725 · **开放 issue**: 989 · **贡献者**: 185
+- **Star**: 33,182 · **Fork**: 730 · **开放 issue**: 990 · **贡献者**: 197
 
 ## 累计统计
 
-- **发布数**: 70 · **已合并 PR**: 701 · **开放 PR**: 196 · **已关闭 issue**: 742 · **开放 issue**: 247 · **提交数**: 2365
+- **发布数**: 72 · **已合并 PR**: 719 · **开放 PR**: 185 · **已关闭 issue**: 747 · **开放 issue**: 243 · **提交数**: 2394
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 43 | 43 | 20 | 5 | 91 |
-| last60d | 2026-10-30 | 6 | 71 | 55 | 30 | 9 | 168 |
-| 90d | 2026-09-30 | 8 | 74 | 83 | 32 | 18 | 168 |
-| last180d | 2026-07-02 | 8 | 82 | 116 | 39 | 29 | 187 |
-| 360d | 2026-01-03 | 11 | 89 | 136 | 61 | 43 | 201 |
-| last720d | 2025-01-08 | 11 | 109 | 159 | 98 | 72 | 227 |
+| 30d | 2026-11-30 | 4 | 59 | 30 | 20 | 3 | 120 |
+| last60d | 2026-10-31 | 8 | 89 | 44 | 32 | 8 | 197 |
+| 90d | 2026-10-01 | 10 | 91 | 71 | 33 | 15 | 197 |
+| last180d | 2026-07-03 | 10 | 100 | 105 | 39 | 28 | 216 |
+| 360d | 2026-01-04 | 13 | 106 | 125 | 63 | 42 | 230 |
+| last720d | 2025-01-09 | 13 | 125 | 148 | 102 | 69 | 256 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [delta-0.25.0-aarch64-apple-darwin.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz) | 7.1 MiB | `native/darwin/arm64` |
-| [delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/linux/arm64/glibc` |
-| [delta-0.25.0-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-arm-unknown-linux-gnueabihf.tar.gz) | 7.5 MiB | `native/linux/arm/glibc` |
-| [delta-0.25.0-i686-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-i686-unknown-linux-gnu.tar.gz) | 8.9 MiB | `native/linux/x86/glibc` |
-| [delta-0.25.0-x86_64-pc-windows-msvc.zip](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip) | 7.6 MiB | `native/win/x64` |
-| [delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz) | 8.2 MiB | `native/linux/x64/glibc` |
-| [delta-0.25.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-musl.tar.gz) | 8.2 MiB | `native/linux/x64/musl` |
-| [git-delta-musl_0.25.0_amd64.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta-musl_0.25.0_amd64.deb) | 6.2 MiB | `runtime/deb/amd64` |
-| [git-delta_0.25.0_amd64.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_amd64.deb) | 6.1 MiB | `runtime/deb/amd64` |
-| [git-delta_0.25.0_arm64.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_arm64.deb) | 5.3 MiB | `runtime/deb/arm64` |
-| [git-delta_0.25.0_armhf.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_armhf.deb) | 5.3 MiB | `runtime/deb/armhf` |
-| [git-delta_0.25.0_i386.deb](https://github.com/dandavison/delta/releases/download/0.25.0/git-delta_0.25.0_i386.deb) | 6.7 MiB | `runtime/deb/i386` |
+| [delta-0.26.2-aarch64-apple-darwin.tar.gz](https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-aarch64-apple-darwin.tar.gz) | 7.5 MiB | `native/darwin/arm64` |
+| [delta-0.26.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-aarch64-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/arm64/glibc` |
+| [delta-0.26.2-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-arm-unknown-linux-gnueabihf.tar.gz) | 7.8 MiB | `native/linux/arm/glibc` |
+| [delta-0.26.2-i686-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-i686-unknown-linux-gnu.tar.gz) | 9.2 MiB | `native/linux/x86/glibc` |
+| [delta-0.26.2-x86_64-pc-windows-msvc.zip](https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-pc-windows-msvc.zip) | 7.8 MiB | `native/win/x64` |
+| [delta-0.26.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-unknown-linux-gnu.tar.gz) | 8.6 MiB | `native/linux/x64/glibc` |
+| [delta-0.26.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-unknown-linux-musl.tar.gz) | 8.6 MiB | `native/linux/x64/musl` |
+| [git-delta-musl_0.26.2_amd64.deb](https://github.com/dandavison/delta/releases/download/0.26.2/git-delta-musl_0.26.2_amd64.deb) | 6.4 MiB | `runtime/deb/amd64` |
+| [git-delta_0.26.2_amd64.deb](https://github.com/dandavison/delta/releases/download/0.26.2/git-delta_0.26.2_amd64.deb) | 6.4 MiB | `runtime/deb/amd64` |
+| [git-delta_0.26.2_arm64.deb](https://github.com/dandavison/delta/releases/download/0.26.2/git-delta_0.26.2_arm64.deb) | 5.5 MiB | `runtime/deb/arm64` |
+| [git-delta_0.26.2_armhf.deb](https://github.com/dandavison/delta/releases/download/0.26.2/git-delta_0.26.2_armhf.deb) | 5.5 MiB | `runtime/deb/armhf` |
+| [git-delta_0.26.2_i386.deb](https://github.com/dandavison/delta/releases/download/0.26.2/git-delta_0.26.2_i386.deb) | 7.0 MiB | `runtime/deb/i386` |
 
 ## 改进这些数据
 
@@ -91,4 +91,4 @@ delta 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:14:13Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:08:21Z._
