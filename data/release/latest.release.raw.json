@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7820677,
       "digest": "sha256:1b054def8f4fd734720751810576e6f283e8160d352ba12a620ced87c608eecd",
-      "download_count": 618,
+      "download_count": 912,
       "created_at": "2026-12-30T06:43:39Z",
       "updated_at": "2026-12-30T06:43:40Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8223551,
       "digest": "sha256:55cb094e98d559d1449475dd9309d92e5f24abc1762dcf6e7cc8ea718ec96da1",
-      "download_count": 435,
+      "download_count": 621,
       "created_at": "2026-12-30T06:44:40Z",
       "updated_at": "2026-12-30T06:44:52Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8191234,
       "digest": "sha256:9f5db18b11622d26a70fe5cbe4ea98dd536316c2f987d088055d12225a2d6911",
-      "download_count": 32,
+      "download_count": 37,
       "created_at": "2026-12-30T06:44:15Z",
       "updated_at": "2026-12-30T06:44:16Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-arm-unknown-linux-gnueabihf.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9694480,
       "digest": "sha256:5b0c2af52b3165a511ee2cc9fec9215e93cc3978cef3458294bb77be7fcbe37a",
-      "download_count": 22,
+      "download_count": 27,
       "created_at": "2026-12-30T06:44:10Z",
       "updated_at": "2026-12-30T06:44:11Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-i686-unknown-linux-gnu.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8174083,
       "digest": "sha256:84f9f47b4cb8d2bb91f15969af45b76dcf2dfc66645b00beadb1b85dfa572f18",
-      "download_count": 3183,
+      "download_count": 4184,
       "created_at": "2026-12-30T06:43:27Z",
       "updated_at": "2026-12-30T06:43:28Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-pc-windows-msvc.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8976544,
       "digest": "sha256:ed6731aac082ff1007f884aba210a71a846bd2b94e31ddba6d2f7ead9008b916",
-      "download_count": 2586,
+      "download_count": 3508,
       "created_at": "2026-12-30T06:43:32Z",
       "updated_at": "2026-12-30T06:43:34Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 9006277,
       "digest": "sha256:b9fb6e6d85b4fa2524b96d9aca47ae3c012de6a0257031a3c64ef368d5380ace",
-      "download_count": 1513,
+      "download_count": 2433,
       "created_at": "2026-12-30T06:42:59Z",
       "updated_at": "2026-12-30T06:43:04Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6748076,
       "digest": "sha256:7b19b6fa636be79ce68059b4b48865b702098441b2565703d6bf52599de97044",
-      "download_count": 82,
+      "download_count": 95,
       "created_at": "2026-12-30T06:43:00Z",
       "updated_at": "2026-12-30T06:43:01Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/git-delta-musl_0.26.3_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6710740,
       "digest": "sha256:a1d5a7c08066a72134e7cfd2cecb71844340a712e0ddd559cbb95a4b11e47184",
-      "download_count": 276,
+      "download_count": 356,
       "created_at": "2026-12-30T06:43:32Z",
       "updated_at": "2026-12-30T06:43:45Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/git-delta_0.26.3_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5806432,
       "digest": "sha256:16391a309f4981241f7101d98dd52aad370ed8d50f6a6932f530c0ad59d686c3",
-      "download_count": 102,
+      "download_count": 124,
       "created_at": "2026-12-30T06:44:40Z",
       "updated_at": "2026-12-30T06:44:40Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/git-delta_0.26.3_arm64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5775592,
       "digest": "sha256:f1f66e0b94fd875f1e5e7f901ef9d3dfa1dd78808108ac0c94fb62b86478f4f3",
-      "download_count": 33,
+      "download_count": 38,
       "created_at": "2026-12-30T06:44:15Z",
       "updated_at": "2026-12-30T06:44:17Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/git-delta_0.26.3_armhf.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 7330848,
       "digest": "sha256:b37b9497775d112cdc7610181b1ab3c71a1af93d52c3b8d615e4b4749407fdd9",
-      "download_count": 24,
+      "download_count": 28,
       "created_at": "2026-12-30T06:44:10Z",
       "updated_at": "2026-12-30T06:44:23Z",
       "browser_download_url": "https://github.com/dandavison/delta/releases/download/0.26.3/git-delta_0.26.3_i386.deb"
